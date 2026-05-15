@@ -23,7 +23,3 @@ Sistema de estoque simples em Python com múltiplas funções para modularizaç�
 ## Conclusão
 
 A modularização melhora a legibilidade do código, facilita manutenção e permite reutilização de funções.
-
-## Conclusão
-
-A modularização melhora a legibilidade do código, facilita manutenção e permite reutilização de funções.
